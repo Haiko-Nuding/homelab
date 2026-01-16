@@ -1,0 +1,5 @@
+# .gitignore
+.idea
+.env
+forgejo-data/
+forgejo-db/
